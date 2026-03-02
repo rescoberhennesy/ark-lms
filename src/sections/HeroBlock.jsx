@@ -30,12 +30,7 @@ function HeroBlock() {
 
   return (
     <section className="hero-slider">
-      <div
-        className="hero-slide"
-        style={{
-          backgroundImage: `url(${slides[active].image})`
-        }}
-      >
+      <div className="hero-slide" style={{ backgroundImage: `url(${slides[active].image})`}} >
         <div className="hero-dark">
           <div className="hero-content">
             <h1>{slides[active].title}</h1>
@@ -52,16 +47,12 @@ function HeroBlock() {
 
         <div className="hero-dots">
           {slides.map((_, index) => (
-            <span
-              key={index}
-              className={`hero-dot ${active === index ? "active" : ""}`}
-              onClick={() => goToSlide(index)}
-            />
-          ))}
+            <span key={index} className={
+              `hero-dot ${active === index ? "active" : ""}`} 
+              onClick={() => goToSlide(index)}/> ))}
         </div>
       </div>
     </section>
   );
 }
-
 export default HeroBlock;
