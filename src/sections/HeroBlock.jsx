@@ -9,7 +9,7 @@ function HeroBlock() {
     },
     {
       image: "/2.png", 
-      title: "Admission for SY 2026–2027 is now open",
+      title: "Admission for SY 2026–2027 is now open!!",
       text: "Apply now and secure your future with ARK Technological Institute. Limited slots available."
     }
   ];
@@ -43,7 +43,6 @@ function HeroBlock() {
           </div>
         </div>
 
-        {/* Arrows */}
         <button className="hero-arrow left" onClick={prevSlide}>
           ‹
         </button>
@@ -51,7 +50,6 @@ function HeroBlock() {
           ›
         </button>
 
-        {/* Dots */}
         <div className="hero-dots">
           {slides.map((_, index) => (
             <span
